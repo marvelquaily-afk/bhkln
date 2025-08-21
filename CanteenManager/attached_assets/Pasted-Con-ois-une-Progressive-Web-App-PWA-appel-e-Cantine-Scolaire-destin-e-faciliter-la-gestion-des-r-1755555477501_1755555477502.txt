@@ -1,0 +1,131 @@
+Conçois une Progressive Web App (PWA) appelée Cantine Scolaire destinée à faciliter la gestion des repas dans une école.
+L’application doit être modulaire, extensible et facilement modifiable ultérieurement.
+
+🔹 Règles générales
+
+Interface minimaliste, claire et facile d’utilisation.
+
+Navigation fluide (boutons/onglets clairs).
+
+Distinction visuelle nette entre Élèves, Admins, et Hauts Admins (couleurs différentes).
+
+Les Admins et Hauts Admins doivent aussi avoir accès à toutes les fonctionnalités Élèves.
+
+Structure du code prévue pour des modifications futures (ajout ou suppression de fonctionnalités).
+
+🔹 Authentification et gestion des comptes
+
+Première ouverture (Onboarding) :
+
+Proposer une page d’accueil avec choix :
+
+Se connecter
+
+Créer un compte
+
+Interface moderne et sympa.
+
+Création de compte :
+
+Demande de création envoyée aux Admins pour validation manuelle avant activation du compte.
+
+Une fois validé → l’utilisateur reçoit la confirmation et peut se connecter.
+
+Types d’utilisateurs :
+
+Élève (Utilisateur simple)
+
+Admin (Gestion cantine)
+
+Haut Admin (Super admin – accès spécial et sécurisé)
+
+Connexion spéciale Haut Admin :
+
+Authentification par email sécurisé.
+
+Accès uniquement aux Hauts Admins.
+
+Admins temporaires :
+
+Possibilité d’autoriser certains comptes comme admin pour une durée limitée, via un mot de passe/validation spéciale.
+
+🔹 Interfaces et fonctionnalités
+1. Interface Élève
+
+Accueil (Home)
+
+Logo / titre
+
+Boutons : “Voir le menu”, “Passer une commande”, “Connexion admin”, “Profil (icône photo en haut)”.
+
+Voir le menu (View Menu)
+
+Liste des plats avec : nom, prix, disponibilité.
+
+Bouton retour Accueil.
+
+Passer une commande (Place Order)
+
+Liste des plats disponibles avec cases à cocher ou “Ajouter”.
+
+Zone récapitulative (plats sélectionnés + total).
+
+Bouton “Confirmer la commande”.
+
+Message confirmation ou erreur (si stock insuffisant).
+
+Profil (nouveau bouton avec icône en haut à droite)
+
+Page profil utilisateur (informations basiques).
+
+Support (?)
+
+Bouton “?” accessible partout.
+
+Permet d’envoyer une question → redirection vers un email (support cantine).
+
+Blog (nouvelle page)
+
+Page affichant les messages publiés par le Haut Admin.
+
+2. Interface Admin
+
+Authentification obligatoire (login/code secret).
+
+Tableau de bord Admin
+
+“Ajouter/Modifier le menu” : formulaire (nom du plat, prix, quantité).
+
+“Gérer les stocks” : mise à jour des quantités.
+
+“Voir les commandes du jour”.
+
+“Gérer les demandes de création de comptes” : accepter ou refuser les nouvelles demandes.
+
+Accès aussi aux fonctionnalités Élève (voir menu, passer commande, blog, profil, support).
+
+3. Interface Haut Admin
+
+Accessible uniquement via authentification sécurisée par email.
+
+Fonctionnalités spéciales :
+
+Gérer les comptes Admin et Haut Admin (promotion, rétrogradation, suppression).
+
+Gérer la configuration globale de l’appli.
+
+Publier sur le Blog (messages visibles par tous).
+
+Accès aussi à toutes les fonctionnalités Admin + Élève.
+
+🔹 Autres contraintes
+
+Application PWA → installable sur mobile (icône sur écran d’accueil).
+
+Architecture modulaire pour permettre d’ajouter plus tard :
+
+Système de notifications.
+
+Paiement en ligne.
+
+Historique de commandes.
